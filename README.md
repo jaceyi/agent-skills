@@ -1,5 +1,7 @@
 # Agent Skills
 
+[![skills.sh](https://skills.sh/b/jaceyi/agent-skills)](https://skills.sh/jaceyi/agent-skills)
+
 Reusable skills for AI coding agents.
 
 ## 项目接手扫描
