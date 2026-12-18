@@ -1,4 +1,4 @@
 interface:
   display_name: "项目接手扫描"
-  short_description: "扫描已有项目，梳理架构、复用能力和可持续维护的项目上下文"
-  default_prompt: "使用 $onboard-existing-project 扫描当前代码库，并生成项目地图、复用目录和典型实现文档。"
+  short_description: "沿真实调用链梳理项目架构、复用能力和典型实现，按需生成或更新交接文档"
+  default_prompt: "使用 $onboard-existing-project 梳理当前仓库，在对话中说明关键调用链、可复用能力和改动后的验证方法。"
